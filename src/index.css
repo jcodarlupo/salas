@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 font-sans antialiased selection:bg-primary-100 selection:text-primary-900;
+    background-color: #f8fafc;
+    background-image:
+      radial-gradient(at 0% 0%, hsla(252, 82%, 96%, 1) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, hsla(270, 90%, 96%, 1) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, hsla(220, 80%, 96%, 1) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, hsla(200, 80%, 96%, 1) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading font-medium text-slate-900;
+  }
+}
